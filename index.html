@@ -1,0 +1,45 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Math Equation Visualizer</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;700;800&family=Space+Grotesk:wght@500;700&display=swap" rel="stylesheet" />
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <div class="bg-orb orb-a"></div>
+    <div class="bg-orb orb-b"></div>
+    <main class="app-shell">
+      <header class="hero">
+        <p class="eyebrow">Interactive Learning</p>
+        <h1>Math Equation Visual Simulator</h1>
+        <p>
+          Choose an equation, tweak values, and watch the visualization update instantly.
+        </p>
+      </header>
+
+      <section class="panel controls-panel">
+        <label for="equationSelect" class="control-label">Equation</label>
+        <div class="select-wrap">
+          <select id="equationSelect" aria-label="Select equation"></select>
+        </div>
+
+        <div id="equationMeta" class="equation-meta"></div>
+        <div id="equationGuide" class="equation-guide"></div>
+        <div id="sliders" class="sliders"></div>
+      </section>
+
+      <section class="panel visual-panel">
+        <div class="canvas-wrap">
+          <canvas id="plotCanvas" width="920" height="520" aria-label="Equation visualization"></canvas>
+        </div>
+        <div id="equationReadout" class="equation-readout"></div>
+      </section>
+    </main>
+
+    <script src="app.js"></script>
+  </body>
+</html>
